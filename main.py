@@ -6,7 +6,8 @@ guard: take the snack, shut the door, expect no wisdom.
 """
 import os
 
-# Revised: 'life answer from the leftovers' lands last.
+# Revised twice: hour first, 'life answer from the
+# leftovers' kept as the cold last beat (96 chars).
 TEXT = (
     "It's 2 AM. Grab your cheese, close my door, and stop "
     "expecting a life answer from the leftovers."
